@@ -2,39 +2,28 @@ User-agent: *
 Allow: /
 Sitemap: https://nxtcraft.github.io/sitemap.xml
 
-# Block AI training crawlers
-User-agent: GPTBot
-Disallow: /
-
+# AI assistants fetching a page to answer a user's question, and AI search
+# indexes: allowed, so assistants can read and cite these calculators.
 User-agent: ChatGPT-User
-Disallow: /
+User-agent: OAI-SearchBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
 
-User-agent: CCBot
-Disallow: /
-
+# AI model-training crawlers: blocked.
+User-agent: GPTBot
+User-agent: ClaudeBot
 User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Claude-Web
-Disallow: /
-
+User-agent: CCBot
 User-agent: Google-Extended
-Disallow: /
-
-User-agent: Omgilibot
-Disallow: /
-
-User-agent: FacebookBot
-Disallow: /
-
-User-agent: Diffbot
-Disallow: /
-
+User-agent: Applebot-Extended
 User-agent: Bytespider
-Disallow: /
-
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: Omgilibot
+User-agent: Diffbot
 User-agent: ImagesiftBot
-Disallow: /
-
 User-agent: cohere-ai
 Disallow: /
