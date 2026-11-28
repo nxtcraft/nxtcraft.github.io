@@ -17,7 +17,7 @@ SECTIONS = {
            ('In-hand Salary','taxcalc/take-home/'),('Gratuity','gratuity/'),('FnF','gratuity/fnf/'),('PF &amp; PPF','pfcalc/'),
            ('EMI','emicalc/'),('SIP','sipcalc/'),('FD &amp; RD','fdcalc/'),('GST','gstcalc/'),('Salary Slip','salaryslip/'),
            ('Rent Receipt','rentreceipt/'),('Invoice','invoicelab/'),('Trading','tradecalc/'),('ShopBook','shopbook/')]),
-  'docs': dict(name='PDF &amp; Docs', path='pdf-tools/', label='PDF and document tools',
+  'docs': dict(name='Documents', path='documents/', label='Document tools',
     repos='pdfcraft imagecraft aadhaar-mask pdf-text resumekit biodatakit qrcraft'.split(),
     links=[('PDF Tools','pdflab/'),('Compress PDF','pdflab/compress/'),('Merge PDF','pdflab/merge/'),('Unlock PDF','pdflab/unlock/'),
            ('Edit PDF','pdflab/edit/'),('PDF to Word','pdflab/pdf-to-word/'),('Image Tools','imglab/'),('Exam Photo','imglab/exam/'),
