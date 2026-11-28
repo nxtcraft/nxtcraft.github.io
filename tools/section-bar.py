@@ -80,6 +80,7 @@ def main():
                 if '/node_modules/' in f or os.path.basename(f).startswith('google'): continue
                 s = open(f, encoding='utf8').read()
                 if 'http-equiv="refresh"' in s.lower(): continue
+                if '<!-- nc-embed -->' in s: continue  # embeddable widgets: no site chrome
                 rel = os.path.relpath(os.path.dirname(f), base).replace('\\', '/')
                 url_path = SERVE.get(repo, repo) + '/' + ('' if rel == '.' else rel + '/')
                 if not f.endswith('index.html'): url_path += os.path.basename(f)
