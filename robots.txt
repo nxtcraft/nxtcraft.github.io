@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Sitemap: https://nxtcraft.github.io/sitemap.xml
+Sitemap: https://nxtcraft.github.io/sitemap.txt
 
 # AI assistants fetching a page to answer a user's question, and AI search
 # indexes: allowed, so assistants can read and cite these calculators.
